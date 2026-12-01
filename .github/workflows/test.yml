@@ -27,7 +27,7 @@ jobs:
           size: 15G
       - uses: actions/checkout@v7
       - name: Install nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
       - name: Setup cachix
         uses: cachix/cachix-action@v17
         with:
@@ -43,7 +43,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Install nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
       - name: Setup cachix
         uses: cachix/cachix-action@v17
         with:
